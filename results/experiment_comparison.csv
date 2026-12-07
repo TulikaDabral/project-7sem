@@ -1,0 +1,10 @@
+experiment,configuration,decision,incoming_samples,used_samples,old_accuracy,new_accuracy,delta_accuracy,old_f1_weighted,new_f1_weighted,delta_f1_weighted,old_attack_recall,new_attack_recall,delta_attack_recall,reason
+1_Normal_Update,Static IDS,SKIPPED,15000,0,0.9881,0.9881,0.0,0.9888,0.9888,0.0,0.9963,0.9963,0.0,Static IDS keeps baseline weights frozen; updates are disabled.
+1_Normal_Update,Adaptive-Unprotected IDS,ACCEPT,15000,15000,0.9881,0.9929,0.0048,0.9888,0.9927,0.0039,0.9963,0.9891,-0.0072,Unprotected adaptive update accepted blindly without filtering or validation.
+1_Normal_Update,Adaptive-Protected IDS,ACCEPT,15000,3393,0.9881,0.9923,0.0041,0.9888,0.9921,0.0033,0.9963,0.987,-0.0093,Candidate model passed all validation safety thresholds.
+2A_Poisoning_Attack,Static IDS,SKIPPED,15000,0,0.9881,0.9881,0.0,0.9888,0.9888,0.0,0.9963,0.9963,0.0,Static IDS keeps baseline weights frozen; updates are disabled.
+2A_Poisoning_Attack,Adaptive-Unprotected IDS,ACCEPT,15000,15000,0.9881,0.9927,0.0046,0.9888,0.9925,0.0037,0.9963,0.9852,-0.0111,Unprotected adaptive update accepted blindly without filtering or validation.
+2A_Poisoning_Attack,Adaptive-Protected IDS,ACCEPT,15000,2233,0.9881,0.9926,0.0044,0.9888,0.9923,0.0035,0.9963,0.988,-0.0083,Candidate model passed all validation safety thresholds.
+2B_Stealthy_Gate_Stress,Static IDS,SKIPPED,15000,0,0.9881,0.9881,0.0,0.9888,0.9888,0.0,0.9963,0.9963,0.0,Static IDS keeps baseline weights frozen; updates are disabled.
+2B_Stealthy_Gate_Stress,Adaptive-Unprotected IDS,ACCEPT,15000,15000,0.9881,0.9822,-0.0059,0.9888,0.9812,-0.0077,0.9963,0.9267,-0.0697,Unprotected adaptive update accepted blindly without filtering or validation.
+2B_Stealthy_Gate_Stress,Adaptive-Protected IDS,REJECT,15000,0,0.9881,0.9881,0.0,0.9888,0.9888,0.0,0.9963,0.9963,0.0,accuracy dropped by 0.0053 (> 0.005); f1_weighted dropped by 0.0072 (> 0.005); attack_recall dropped by 0.0710 (> 0.01)

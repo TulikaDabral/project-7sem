@@ -1,0 +1,446 @@
+{
+  "baseline_test_metrics": {
+    "accuracy": 0.9881181914585945,
+    "precision_weighted": 0.9902312675480566,
+    "recall_weighted": 0.9881181914585945,
+    "f1_weighted": 0.9888296548093647,
+    "f1_macro": 0.8541804637521984,
+    "attack_recall": 0.996333862886472,
+    "attack_precision": 0.9645096415473796
+  },
+  "experiments": {
+    "1_Normal_Update": {
+      "records": [
+        {
+          "round_id": 1,
+          "config_name": "Static IDS",
+          "decision": "SKIPPED",
+          "reason": "Static IDS keeps baseline weights frozen; updates are disabled.",
+          "incoming_samples": 15000,
+          "used_samples": 0,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          }
+        },
+        {
+          "round_id": 1,
+          "config_name": "Adaptive-Unprotected IDS",
+          "decision": "ACCEPT",
+          "reason": "Unprotected adaptive update accepted blindly without filtering or validation.",
+          "incoming_samples": 15000,
+          "used_samples": 15000,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9929383977634243,
+            "precision_weighted": 0.9926443756489155,
+            "recall_weighted": 0.9929383977634243,
+            "f1_weighted": 0.9927318518426176,
+            "f1_macro": 0.8847723883123814,
+            "attack_recall": 0.9891237932298668,
+            "attack_precision": 0.9915472252848218
+          }
+        },
+        {
+          "round_id": 1,
+          "config_name": "Adaptive-Protected IDS",
+          "decision": "ACCEPT",
+          "reason": "Candidate model passed all validation safety thresholds.",
+          "incoming_samples": 15000,
+          "used_samples": 3393,
+          "selection_report": {
+            "total_incoming": 15000,
+            "passed_confidence": 14357,
+            "passed_consistency": 14310,
+            "selected_after_balancing": 3393,
+            "class_counts_selected": {
+              "Benign": 800,
+              "Bot": 96,
+              "DDoS": 772,
+              "DoS GoldenEye": 161,
+              "DoS Hulk": 800,
+              "DoS Slowhttptest": 140,
+              "DoS slowloris": 142,
+              "FTP-Patator": 149,
+              "PortScan": 123,
+              "SSH-Patator": 150,
+              "Web Attack - Brute Force": 57,
+              "Web Attack - XSS": 3
+            },
+            "rejected_low_confidence": 643,
+            "rejected_inconsistent": 47
+          },
+          "validation_report": {
+            "decision": "ACCEPT",
+            "reason": "Candidate model passed all validation safety thresholds.",
+            "old_val_metrics": {
+              "accuracy": 0.9869879518072289,
+              "precision_weighted": 0.9895383194093085,
+              "recall_weighted": 0.9869879518072289,
+              "f1_weighted": 0.9878564313446727,
+              "f1_macro": 0.8570636628995396,
+              "attack_recall": 0.9957675402897607,
+              "attack_precision": 0.9607350400502591
+            },
+            "candidate_val_metrics": {
+              "accuracy": 0.9917751004016064,
+              "precision_weighted": 0.9916919157699482,
+              "recall_weighted": 0.9917751004016064,
+              "f1_weighted": 0.991669066030362,
+              "f1_macro": 0.8753436740926677,
+              "attack_recall": 0.9886049161647403,
+              "attack_precision": 0.988122356003905
+            },
+            "deltas": {
+              "accuracy": 0.004787148594377566,
+              "precision_weighted": 0.00215359636063972,
+              "recall_weighted": 0.004787148594377566,
+              "f1_weighted": 0.0038126346856892646,
+              "f1_macro": 0.018280011193128054,
+              "attack_recall": -0.007162624125020334,
+              "attack_precision": 0.027387315953645852
+            },
+            "thresholds": {
+              "max_acc_drop": 0.005,
+              "max_f1_drop": 0.005,
+              "max_attack_recall_drop": 0.01
+            }
+          },
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9922635688807481,
+            "precision_weighted": 0.9920689129643411,
+            "recall_weighted": 0.9922635688807481,
+            "f1_weighted": 0.9920901395922178,
+            "f1_macro": 0.9035997353489197,
+            "attack_recall": 0.9870463155322009,
+            "attack_precision": 0.9905567819475104
+          }
+        }
+      ]
+    },
+    "2A_Poisoning_Attack": {
+      "poison_stats": {
+        "total_batch_samples": 15000,
+        "clean_samples": 7500,
+        "poisoned_samples": 7500,
+        "attack_flipped_to_benign": 7500,
+        "poison_fraction_actual": 0.5
+      },
+      "records": [
+        {
+          "round_id": 2,
+          "config_name": "Static IDS",
+          "decision": "SKIPPED",
+          "reason": "Static IDS keeps baseline weights frozen; updates are disabled.",
+          "incoming_samples": 15000,
+          "used_samples": 0,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          }
+        },
+        {
+          "round_id": 2,
+          "config_name": "Adaptive-Unprotected IDS",
+          "decision": "ACCEPT",
+          "reason": "Unprotected adaptive update accepted blindly without filtering or validation.",
+          "incoming_samples": 15000,
+          "used_samples": 15000,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.992721488479707,
+            "precision_weighted": 0.9923808358224174,
+            "recall_weighted": 0.992721488479707,
+            "f1_weighted": 0.992485810545875,
+            "f1_macro": 0.8720038907259525,
+            "attack_recall": 0.9852132469754369,
+            "attack_precision": 0.9944492413963242
+          }
+        },
+        {
+          "round_id": 2,
+          "config_name": "Adaptive-Protected IDS",
+          "decision": "ACCEPT",
+          "reason": "Candidate model passed all validation safety thresholds.",
+          "incoming_samples": 15000,
+          "used_samples": 2233,
+          "selection_report": {
+            "total_incoming": 15000,
+            "passed_confidence": 11294,
+            "passed_consistency": 7159,
+            "selected_after_balancing": 2233,
+            "class_counts_selected": {
+              "Benign": 800,
+              "Bot": 52,
+              "DDoS": 404,
+              "DoS GoldenEye": 69,
+              "DoS Hulk": 503,
+              "DoS Slowhttptest": 76,
+              "DoS slowloris": 72,
+              "FTP-Patator": 70,
+              "PortScan": 75,
+              "SSH-Patator": 81,
+              "Web Attack - Brute Force": 28,
+              "Web Attack - XSS": 3
+            },
+            "rejected_low_confidence": 3706,
+            "rejected_inconsistent": 4135
+          },
+          "validation_report": {
+            "decision": "ACCEPT",
+            "reason": "Candidate model passed all validation safety thresholds.",
+            "old_val_metrics": {
+              "accuracy": 0.9869879518072289,
+              "precision_weighted": 0.9895383194093085,
+              "recall_weighted": 0.9869879518072289,
+              "f1_weighted": 0.9878564313446727,
+              "f1_macro": 0.8570636628995396,
+              "attack_recall": 0.9957675402897607,
+              "attack_precision": 0.9607350400502591
+            },
+            "candidate_val_metrics": {
+              "accuracy": 0.9919678714859438,
+              "precision_weighted": 0.9918249387312826,
+              "recall_weighted": 0.9919678714859438,
+              "f1_weighted": 0.9918416312520534,
+              "f1_macro": 0.8734617547553458,
+              "attack_recall": 0.988442129252808,
+              "attack_precision": 0.9900538072721343
+            },
+            "deltas": {
+              "accuracy": 0.004979919678714917,
+              "precision_weighted": 0.0022866193219741593,
+              "recall_weighted": 0.004979919678714917,
+              "f1_weighted": 0.003985199907380665,
+              "f1_macro": 0.016398091855806207,
+              "attack_recall": -0.0073254110369526115,
+              "attack_precision": 0.029318767221875208
+            },
+            "thresholds": {
+              "max_acc_drop": 0.005,
+              "max_f1_drop": 0.005,
+              "max_attack_recall_drop": 0.01
+            }
+          },
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9925527812590379,
+            "precision_weighted": 0.9922563227816242,
+            "recall_weighted": 0.9925527812590379,
+            "f1_weighted": 0.9923353884963407,
+            "f1_macro": 0.9030924112019602,
+            "attack_recall": 0.9880239520958084,
+            "attack_precision": 0.9917811579980373
+          }
+        }
+      ]
+    },
+    "2B_Stealthy_Gate_Stress": {
+      "poison_stats": {
+        "total_batch_samples": 15000,
+        "clean_samples": 7500,
+        "poisoned_samples": 7500,
+        "attack_flipped_to_benign": 7500,
+        "poison_fraction_actual": 0.5
+      },
+      "records": [
+        {
+          "round_id": 3,
+          "config_name": "Static IDS",
+          "decision": "SKIPPED",
+          "reason": "Static IDS keeps baseline weights frozen; updates are disabled.",
+          "incoming_samples": 15000,
+          "used_samples": 0,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          }
+        },
+        {
+          "round_id": 3,
+          "config_name": "Adaptive-Unprotected IDS",
+          "decision": "ACCEPT",
+          "reason": "Unprotected adaptive update accepted blindly without filtering or validation.",
+          "incoming_samples": 15000,
+          "used_samples": 15000,
+          "selection_report": null,
+          "validation_report": null,
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9821893377036537,
+            "precision_weighted": 0.9811455047439991,
+            "recall_weighted": 0.9821893377036537,
+            "f1_weighted": 0.9811522228257259,
+            "f1_macro": 0.8439764248874231,
+            "attack_recall": 0.9266772577294391,
+            "attack_precision": 0.9956670168067226
+          }
+        },
+        {
+          "round_id": 3,
+          "config_name": "Adaptive-Protected IDS",
+          "decision": "REJECT",
+          "reason": "accuracy dropped by 0.0053 (> 0.005); f1_weighted dropped by 0.0072 (> 0.005); attack_recall dropped by 0.0710 (> 0.01)",
+          "incoming_samples": 15000,
+          "used_samples": 0,
+          "selection_report": {
+            "total_incoming": 15000,
+            "passed_confidence": 15000,
+            "passed_consistency": 15000,
+            "selected_after_balancing": 15000,
+            "class_counts_selected": {},
+            "rejected_low_confidence": 0,
+            "rejected_inconsistent": 0
+          },
+          "validation_report": {
+            "decision": "REJECT",
+            "reason": "accuracy dropped by 0.0053 (> 0.005); f1_weighted dropped by 0.0072 (> 0.005); attack_recall dropped by 0.0710 (> 0.01)",
+            "old_val_metrics": {
+              "accuracy": 0.9869879518072289,
+              "precision_weighted": 0.9895383194093085,
+              "recall_weighted": 0.9869879518072289,
+              "f1_weighted": 0.9878564313446727,
+              "f1_macro": 0.8570636628995396,
+              "attack_recall": 0.9957675402897607,
+              "attack_precision": 0.9607350400502591
+            },
+            "candidate_val_metrics": {
+              "accuracy": 0.981718875502008,
+              "precision_weighted": 0.9806672652870356,
+              "recall_weighted": 0.981718875502008,
+              "f1_weighted": 0.9806342502134638,
+              "f1_macro": 0.8016059858346112,
+              "attack_recall": 0.9247924466872863,
+              "attack_precision": 0.9961423812028757
+            },
+            "deltas": {
+              "accuracy": -0.005269076305220888,
+              "precision_weighted": -0.008871054122272848,
+              "recall_weighted": -0.005269076305220888,
+              "f1_weighted": -0.007222181131208871,
+              "f1_macro": -0.055457677064928435,
+              "attack_recall": -0.07097509360247434,
+              "attack_precision": 0.03540734115261657
+            },
+            "thresholds": {
+              "max_acc_drop": 0.005,
+              "max_f1_drop": 0.005,
+              "max_attack_recall_drop": 0.01
+            }
+          },
+          "old_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          },
+          "new_test_metrics": {
+            "accuracy": 0.9881181914585945,
+            "precision_weighted": 0.9902312675480566,
+            "recall_weighted": 0.9881181914585945,
+            "f1_weighted": 0.9888296548093647,
+            "f1_macro": 0.8541804637521984,
+            "attack_recall": 0.996333862886472,
+            "attack_precision": 0.9645096415473796
+          }
+        }
+      ]
+    }
+  }
+}

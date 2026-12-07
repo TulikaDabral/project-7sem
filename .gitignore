@@ -1,0 +1,51 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Packaging & build
+*.egg-info/
+dist/
+build/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Datasets (raw & processed parquet/csv files)
+data/raw/
+data/processed/
+*.parquet
+data/**/*.csv
+
+# Saved model binaries
+models/*.joblib
+models/*.pkl
+models/*.pt
+models/*.pth
+models/*.h5
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & temp files
+*.log
+tmp/
+temp/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

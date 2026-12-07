@@ -1,0 +1,181 @@
+{
+  "raw_files": [
+    {
+      "file": "Benign-Monday-no-metadata.parquet",
+      "rows": 458831,
+      "columns": 78
+    },
+    {
+      "file": "Botnet-Friday-no-metadata.parquet",
+      "rows": 176038,
+      "columns": 78
+    },
+    {
+      "file": "Bruteforce-Tuesday-no-metadata.parquet",
+      "rows": 389714,
+      "columns": 78
+    },
+    {
+      "file": "DDoS-Friday-no-metadata.parquet",
+      "rows": 221264,
+      "columns": 78
+    },
+    {
+      "file": "DoS-Wednesday-no-metadata.parquet",
+      "rows": 584991,
+      "columns": 78
+    },
+    {
+      "file": "Infiltration-Thursday-no-metadata.parquet",
+      "rows": 207630,
+      "columns": 78
+    },
+    {
+      "file": "Portscan-Friday-no-metadata.parquet",
+      "rows": 119522,
+      "columns": 78
+    },
+    {
+      "file": "WebAttacks-Thursday-no-metadata.parquet",
+      "rows": 155820,
+      "columns": 78
+    }
+  ],
+  "cleaning": {
+    "initial_rows": 2313810,
+    "rows_after_label_clean": 2313810,
+    "missing_label_rows_dropped": 0,
+    "invalid_label_rows_dropped": 0,
+    "inf_values_replaced": 0,
+    "nan_values_before_inf_replace": 0,
+    "total_values_imputed": 0,
+    "constant_columns_removed": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "final_feature_count": 69
+  },
+  "rows_used_for_splits": 207468,
+  "feature_count": 69,
+  "classes": [
+    "Benign",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "splits": {
+    "train": {
+      "rows": 103732,
+      "binary_distribution": {
+        "Benign": 83272,
+        "Malicious": 20460
+      },
+      "class_distribution": {
+        "Benign": 83272,
+        "DoS Hulk": 7279,
+        "DDoS": 5391,
+        "DoS slowloris": 1000,
+        "FTP-Patator": 1000,
+        "DoS GoldenEye": 1000,
+        "SSH-Patator": 1000,
+        "DoS Slowhttptest": 1000,
+        "PortScan": 978,
+        "Web Attack - Brute Force": 735,
+        "Bot": 718,
+        "Web Attack - XSS": 326,
+        "Infiltration": 18,
+        "Web Attack - Sql Injection": 10,
+        "Heartbleed": 5
+      }
+    },
+    "val": {
+      "rows": 31125,
+      "binary_distribution": {
+        "Benign": 24982,
+        "Malicious": 6143
+      },
+      "class_distribution": {
+        "Benign": 24982,
+        "DoS Hulk": 2184,
+        "DDoS": 1618,
+        "FTP-Patator": 300,
+        "DoS slowloris": 300,
+        "DoS GoldenEye": 300,
+        "DoS Slowhttptest": 300,
+        "SSH-Patator": 300,
+        "PortScan": 294,
+        "Web Attack - Brute Force": 221,
+        "Bot": 216,
+        "Web Attack - XSS": 98,
+        "Infiltration": 6,
+        "Web Attack - Sql Injection": 4,
+        "Heartbleed": 2
+      }
+    },
+    "test": {
+      "rows": 41492,
+      "binary_distribution": {
+        "Benign": 33309,
+        "Malicious": 8183
+      },
+      "class_distribution": {
+        "Benign": 33309,
+        "DoS Hulk": 2911,
+        "DDoS": 2156,
+        "DoS GoldenEye": 400,
+        "DoS slowloris": 400,
+        "FTP-Patator": 400,
+        "DoS Slowhttptest": 400,
+        "SSH-Patator": 400,
+        "PortScan": 391,
+        "Web Attack - Brute Force": 294,
+        "Bot": 288,
+        "Web Attack - XSS": 130,
+        "Infiltration": 7,
+        "Web Attack - Sql Injection": 4,
+        "Heartbleed": 2
+      }
+    },
+    "update": {
+      "rows": 31119,
+      "binary_distribution": {
+        "Benign": 24982,
+        "Malicious": 6137
+      },
+      "class_distribution": {
+        "Benign": 24982,
+        "DoS Hulk": 2184,
+        "DDoS": 1617,
+        "SSH-Patator": 300,
+        "FTP-Patator": 300,
+        "DoS GoldenEye": 300,
+        "DoS Slowhttptest": 300,
+        "DoS slowloris": 300,
+        "PortScan": 293,
+        "Web Attack - Brute Force": 220,
+        "Bot": 215,
+        "Web Attack - XSS": 98,
+        "Infiltration": 5,
+        "Web Attack - Sql Injection": 3,
+        "Heartbleed": 2
+      }
+    }
+  }
+}
